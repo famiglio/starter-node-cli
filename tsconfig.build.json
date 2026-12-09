@@ -1,0 +1,8 @@
+/** @file Compiles the package source and declaration files into dist/. */
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "extends": "@famiglio/typescript-config/build/node-library.json",
+  "compilerOptions": {
+    "tsBuildInfoFile": "./.cache/tsconfig.build.tsbuildinfo"
+  }
+}
