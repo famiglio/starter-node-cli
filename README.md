@@ -1,17 +1,17 @@
-# starter-ts-pkg
+# starter-node-cli
 
-The Famiglio starter for single-package, publishable Node.js TypeScript
-libraries. It includes a strict TypeScript build, a Vitest test suite with V8
-coverage, the shared quality tools, and the repository baseline from the
+The Famiglio starter for single-package Node.js TypeScript CLIs. It includes a
+strict TypeScript build, a Vitest test suite with V8 coverage, the shared
+quality tools, and the repository baseline from the
 [Famiglio standards](https://github.com/famiglio/rede).
 
-Use it to create a Node.js TypeScript library. For an app or a monorepo, start
-from the matching starter instead.
+Use it to create a Node.js TypeScript CLI. For a library, a web app or a
+monorepo, start from the matching starter instead.
 
 ## Create a repository from it
 
 ```sh
-gh repo create <owner>/<name> --template famiglio/starter-ts-pkg --private --clone
+gh repo create <owner>/<name> --template famiglio/starter-node-cli --private --clone
 cd <name>
 ```
 
@@ -36,8 +36,8 @@ optional local CLIs (CodeRabbit, Renovate and Socket) and lists their scripts.
 ## Set up
 
 ```sh
-gh repo clone famiglio/starter-ts-pkg
-cd starter-ts-pkg
+gh repo clone famiglio/starter-node-cli
+cd starter-node-cli
 pnpm install
 ```
 
@@ -59,7 +59,7 @@ to write a commit message with a prompt.
 | `pnpm fmt:fix`            | Formats the files with Prettier      |
 | `pnpm test`               | Runs the Vitest suite                |
 | `pnpm test:coverage`      | Runs tests with V8 coverage          |
-| `pnpm build`              | Builds ESM and declaration files     |
+| `pnpm build`              | Compiles TypeScript into `dist/`     |
 | `pnpm audit:dependencies` | Reports high-severity advisories     |
 
 CI runs the same checks on every pull request and push to `main`, with the
@@ -67,8 +67,8 @@ pull request title and the workflows, in [`.github/workflows/`](.github/workflow
 
 ESLint lints Markdown, JSON, JSONC, JSON5, CSS, shell scripts, JavaScript and
 TypeScript, with the `recommended` configuration of `@famiglio/eslint-plugin`.
-Source files live in `src/`; tests live in `tests/`. The package tarball
-contains only the built files in `dist/`.
+Source files live in `src/`; tests live in `tests/`. Compiled output goes into
+`dist/`.
 
 ## Repository settings
 

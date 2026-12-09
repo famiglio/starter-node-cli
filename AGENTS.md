@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This repository is the Famiglio starter for single-package Node.js TypeScript libraries.
+This repository is the Famiglio starter for single-package Node.js TypeScript CLIs.
 The standards are in [`docs/standards/`](docs/standards/README.md). Read
 [CONTRIBUTING.md](CONTRIBUTING.md) for the whole workflow.
 

@@ -1,6 +1,6 @@
 # Development tools
 
-The tools to install on your machine to work on `famiglio/starter`. [CONTRIBUTING.md](../CONTRIBUTING.md) says how to set up the repository once they are installed.
+The tools to install on your machine to work on `famiglio/starter-node-cli`. [CONTRIBUTING.md](../CONTRIBUTING.md) says how to set up the repository once they are installed.
 
 The tools that `pnpm install` brings, such as ESLint, Prettier, CSpell, Commitlint, czg and Lefthook, are not listed here: they are dev dependencies in [`package.json`](../package.json).
 
