@@ -1,9 +1,11 @@
 {
-  "name": "@scope/my-package",
+  "name": "@scope/my-cli",
   "version": "0.0.0",
-  "description": "A starter template for single-package Node.js TypeScript libraries.",
+  "private": true,
+  "description": "A starter template for single-package Node.js TypeScript CLIs.",
   "keywords": [
-    "library",
+    "cli",
+    "famiglio",
     "nodejs",
     "starter",
     "template",
@@ -12,12 +14,13 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/famiglio/starter-ts-pkg.git"
+    "url": "git+https://github.com/famiglio/starter-node-cli.git"
   },
   "license": "MIT",
   "type": "module",
-  "exports": "./dist/index.js",
-  "types": "./dist/index.d.ts",
+  "bin": {
+    "my-cli": "./dist/index.js"
+  },
   "files": [
     "dist"
   ],
@@ -83,8 +86,5 @@
       "version": "12.28.0",
       "onFail": "download"
     }
-  },
-  "publishConfig": {
-    "access": "public"
   }
 }
